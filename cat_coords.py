@@ -13,12 +13,14 @@ def cat_coords():
     ser.write(struct.pack("<B", 2))
 
     start_time = time.time()
-    timeout = 5
+    timeout = 10
 
     while True:
-        if ser.in_waiting > 0:
-            response = ser.read(ser.in_waiting).decode()
-            click.echo(response)
+        if ser.in_waiting > 7:
+            response = ser.read(ser.in_waiting)
+            pos_x, pos_y = struct.unpack("<ii", response)
+            click.echo(f"x: {pos_x}")
+            click.echo(f"y: {pos_y}")
             break
         if time.time() - start_time > timeout:
             click.echo("no response")
