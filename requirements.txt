@@ -1,0 +1,6 @@
+click==8.1.8
+colorama==0.4.6
+future==1.0.0
+iso8601==2.1.0
+PyYAML==6.0.2
+serial==0.0.97

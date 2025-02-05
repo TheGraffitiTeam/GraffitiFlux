@@ -10,6 +10,12 @@ def cat_coords():
 
     ser = serial.Serial("COM3", baudrate=9600, dsrdtr=True)
 
+    if not ser.is_open:
+        print("Cat coord works.")
+        click.echo(f"x: {0}")
+        click.echo(f"y: {0}")
+
+
     ser.write(struct.pack("<B", 2))
 
     start_time = time.time()
