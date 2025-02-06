@@ -60,10 +60,10 @@ def detect():
     image_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
 
     # Show the image
-    plt.figure(figsize=(10, 8))
-    plt.imshow(image_rgb)
-    plt.axis('off')
-    plt.show()
+    # plt.figure(figsize=(10, 8))
+    # plt.imshow(image_rgb)
+    # plt.axis('off')
+    # plt.show()
 
 # Run detection
 detect()
